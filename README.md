@@ -32,6 +32,23 @@ I build high-quality, production-ready mobile applications with **Flutter**. Ove
 
 ---
 
+## 🌐 My Portfolio
+
+<div align="center">
+
+### ✨ Explore my interactive 3D portfolio ✨
+
+[![Visit My 3D Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Visit_My_3D_Portfolio-Click_Here-3B1D6E?style=for-the-badge&logo=googlechrome&logoColor=7EE8FA)](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)
+[![Download CV](https://img.shields.io/badge/%F0%9F%93%84_Download_CV-From_Portfolio-161B2E?style=for-the-badge&logo=readthedocs&logoColor=7EE8FA)](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)
+
+**👉 [muse.ai/s/ganesh-bomma-portfolio](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)**
+
+Explore my projects and experience in detail — and download my CV — on my portfolio website.
+
+</div>
+
+---
+
 ## 🛠️ Skills
 
 <div align="center">
