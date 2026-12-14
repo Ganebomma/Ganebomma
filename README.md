@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ganesh%20Bomma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Flutter%20Developer&descSize=20&descAlignY=58" alt="Ganesh Bomma — Senior Flutter Developer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b2e,100:3b1d6e&height=220&section=header&text=Ganesh%20Bomma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Senior%20Flutter%20Developer&descSize=20&descAlignY=64" alt="Ganesh Bomma — Senior Flutter Developer" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=02569B&center=true&vCenter=true&width=650&lines=Senior+Flutter+Developer;30%2B+Production+Apps+Shipped;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Payments+%E2%80%A2+CI%2FCD;Immediate+Joiner" alt="Senior Flutter Developer — 30+ Production Apps Shipped — Immediate Joiner"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=7EE8FA&background=0D1117&center=true&vCenter=true&width=650&lines=Senior+Flutter+Developer;30%2B+Production+Apps+Shipped;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Payments+%E2%80%A2+CI%2FCD;Immediate+Joiner" alt="Senior Flutter Developer — 30+ Production Apps Shipped — Immediate Joiner"/>
 
 📍 Surat, Gujarat, India &nbsp;|&nbsp; 🚀 Immediate Joiner
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-02569B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-bomma)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshbomma2511@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-161B2E?style=for-the-badge&logo=googlechrome&logoColor=7EE8FA)](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A2A4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-bomma)
+[![Email](https://img.shields.io/badge/Email-Contact-3B1D1D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshbomma2511@gmail.com)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Ganebomma&label=Profile%20Views&color=3b1d6e&style=flat)
 
 </div>
 
@@ -22,27 +24,33 @@ I build high-quality, production-ready mobile applications with **Flutter**. Ove
 |:---:|:---:|:---:|:---:|
 | **4+ Years** | **30+ Apps** | **40% Faster** | **35% Fewer Crashes** |
 
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
+
+</div>
+
 ---
 
 ## 🛠️ Skills
 
 <div align="center">
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge)
-![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge)
-![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge)
-![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge)
+![Flutter](https://img.shields.io/badge/Flutter-013A5C?style=for-the-badge&logo=flutter&logoColor=7EE8FA)
+![Dart](https://img.shields.io/badge/Dart-013A5C?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-161B2E?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Riverpod](https://img.shields.io/badge/Riverpod-013A5C?style=for-the-badge)
+![BLoC](https://img.shields.io/badge/BLoC-0B2A3F?style=for-the-badge)
+![GetX](https://img.shields.io/badge/GetX-2D1B4E?style=for-the-badge)
+![Provider](https://img.shields.io/badge/Provider-013A5C?style=for-the-badge)
 
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-2D2A6E?style=for-the-badge&logo=stripe&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white)
 ![Apple Pay](https://img.shields.io/badge/Apple_Pay-000000?style=for-the-badge&logo=applepay&logoColor=white)
-![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-0B2A3F?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-3B2416?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B2A4A?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -71,8 +79,22 @@ I build high-quality, production-ready mobile applications with **Flutter**. Ove
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ganebomma&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,contribs" alt="Ganesh Bomma's GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganebomma&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Ganebomma&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,contribs&bg_color=0d1117" alt="Ganesh Bomma's GitHub stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganebomma&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Most used languages" height="170"/>
+
+<img src="https://streak-stats.demolab.com?user=Ganebomma&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak stats"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ganebomma&theme=tokyonight" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ganebomma/Ganebomma/output/github-snake-dark.svg" alt="Contribution snake animation"/>
 
 </div>
 
@@ -86,6 +108,6 @@ I build high-quality, production-ready mobile applications with **Flutter**. Ove
 
 🌐 [Portfolio](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw) &nbsp;•&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ganesh-bomma) &nbsp;•&nbsp; ✉️ [ganeshbomma2511@gmail.com](mailto:ganeshbomma2511@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b1d6e,50:161b2e,100:0d1117&height=90&section=footer" alt="" width="100%"/>
 
 </div>
