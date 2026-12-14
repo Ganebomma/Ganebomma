@@ -7,7 +7,7 @@
 📍 Surat, Gujarat, India &nbsp;|&nbsp; 🚀 Immediate Joiner
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-161B2E?style=for-the-badge&logo=googlechrome&logoColor=7EE8FA)](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A2A4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-bomma)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A2A4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganesh-bomma-577675200/)
 [![Email](https://img.shields.io/badge/Email-Contact-3B1D1D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshbomma2511@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ganebomma&label=Profile%20Views&color=3b1d6e&style=flat)
@@ -123,7 +123,7 @@ Explore my projects and experience in detail — and download my CV — on my po
 
 **Open to new opportunities as a Senior Flutter Developer — immediate joiner.**
 
-🌐 [Portfolio](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw) &nbsp;•&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ganesh-bomma) &nbsp;•&nbsp; ✉️ [ganeshbomma2511@gmail.com](mailto:ganeshbomma2511@gmail.com)
+🌐 [Portfolio](https://muse.ai/s/ganesh-bomma-portfolio-fj6xs7uxwkxzmxb/b1sMjb4i071O5gfOr0PpaXFEsk-ntN0ArTmqXcwpXYw) &nbsp;•&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ganesh-bomma-577675200/) &nbsp;•&nbsp; ✉️ [ganeshbomma2511@gmail.com](mailto:ganeshbomma2511@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b1d6e,50:161b2e,100:0d1117&height=90&section=footer" alt="" width="100%"/>
 
